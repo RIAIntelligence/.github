@@ -1,9 +1,7 @@
-# RIAIntelligence
+# RIA Intelligence
 
-**Raya** is an assistant for the staff of independent advisory firms: a chat with the firm's work open beside it.
-Every figure it shows comes from the firm's own data, and nothing leaves the firm without a person's approval.
+RIA Intelligence helps independent investment advisory firms decide where AI fits in their practice. We’re building Raya to help their advisers and client service teams prepare for meetings and follow through on the decisions clients make.
 
-We are a small team that builds with Claude Code agents. Every change lands by pull request, passes its checks and an
-independent review, and is released from `main`.
+One of the jobs that shaped Raya was preparing an agenda for a client review. The person drafting it gathers the household’s latest account figures, checks the last meeting’s notes and flags the questions the adviser still needs to raise.
 
-Our repositories are private.
+[Visit our website (invitation required)](https://www.riaintelligence.ai/) · [Security policy](https://github.com/RIAIntelligence/.github/security/policy)
